@@ -8,7 +8,7 @@
 
 A comprehensive, interactive analytics dashboard designed to provide real-time insights into retail business performance. This platform seamlessly integrates financial metrics and operational data to deliver a complete view of business health, enabling data-driven decision-making at every level of the organization.
 
----
+## **Live Dashboard:** [https://retail-sales-kpi-dashboard-iki.streamlit.app](https://retail-sales-kpi-dashboard-iki.streamlit.app)
 
 ## 🎯 Purpose & Vision
 
